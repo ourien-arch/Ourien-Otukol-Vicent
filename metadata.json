@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Worship \u0026 Bible Ministry App",
+  "description": "A comprehensive tool for worship leaders and church members featuring Bible reading, projection, hymns, notes, prayer timers, and audio recording.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
